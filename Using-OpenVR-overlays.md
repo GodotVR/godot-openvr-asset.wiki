@@ -87,6 +87,8 @@ if arvr_interface and arvr_interface.initialize():
 
 Note that the names of "Viewport" and the "2DScene" within may need to be changed, depending on what you named them.
 
+And lastly, we need to set the "Update Mode" under "Render Target" to "Always" on the Viewport.
+
 ### Let's put some things to display on the overlay
 
 Our overlay doesn't display anything at the moment, so it's quite boring to look at. We will add some content to the overlay, via a separate scene. The reason we use a separate scene is to make it easier to edit.
