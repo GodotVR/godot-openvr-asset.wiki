@@ -72,7 +72,20 @@ This controls whether the overlay is visible to the user or not. By default this
 
 This controls the width of the overlay, in meters. Note that this is only a reference for OpenVR, and you can still modify the size and shape of the overlay via setting the transform. By default, this is set to 1 meter.
 
-To finish our Viewport setup, make sure it has a size (by default it would be 0x0). For a Vive Index, you could put it at 2160x1200. If you are unsure, set it to 500 by 500 pixels now.
+To finish our Viewport setup, we need to make sure it has a size (by default it would be 0x0). For a Vive Index for example, it would be 2160x1200 pixels. However, this changes with different headsets.
+
+Fortunately, we have a function to get the render size: `get_render_targetsize()`. We can use this to set our size automatically. In the GDScript we created now can add the following to the end so it looks like:
+
+```GDScript
+
+... previous code ...
+
+if arvr_interface and arvr_interface.initialize():
+    $Viewport.size = arvr_interface.get_render_targetsize()
+    $"Viewport/2DScene".size = arvr_interface.get_render_targetsize()
+```
+
+Note that the names of "Viewport" and the "2DScene" within may need to be changed, depending on what you named them.
 
 ### Let's put some things to display on the overlay
 
