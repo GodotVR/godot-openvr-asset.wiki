@@ -1,3 +1,8 @@
+**This repository is being retired, the documentation has been moved to:
+https://github.com/GodotVR/godot_openvr/wiki**
+
+***
+
 In our [[Setting up a basic project]] page we set up a project that renders to a single viewport. This means we send our stereoscopic images to the HMD and blit our right eye as a preview to screen. In many cases this is exactly what you want because it is the most efficient way to run things especially if you're not very interested in what is going on on the monitor.
 
 When people are spectating or if you are making a two player game with one player in VR you may want to do something else on screen.
