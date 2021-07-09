@@ -1,3 +1,8 @@
+**This repository is being retired, the documentation has been moved to:
+https://github.com/GodotVR/godot_openvr/wiki**
+
+***
+
 >> **Important** Support for the OpenVR action system is currently under development and the functionality presented here is not yet available in the released plugin. This information is presented to make people aware of this breaking change, to help those wanting to test the functionality early, and to gain feedback on this functionality. It is planned to be included in the next major release of the plugin.
 
 **This document is a work in progress!**
